@@ -101,7 +101,7 @@ Before submitting on Devpost (deadline **February 1, 2027 12:00 PM PST**):
 
 - [x] **GitHub repository created:** https://github.com/chemouvski/acoustibench (public, MIT), with the release **v0.1.0** containing the installable debug APK: https://github.com/chemouvski/acoustibench/releases/tag/v0.1.0
 - [x] **Demo video produced (2:42, real emulator footage, see `docs/video-script.md`)**, attached to the release as `AcoustiBench_demo.mp4`.
-- [ ] **Upload the video to YouTube** (public) and put the link in the Devpost form and the README.
+- [x] **Video uploaded to YouTube (public, 2:43):** https://youtu.be/EKrlcItkz6Y (linked from the README).
 - [ ] **Register for the hackathon on Devpost** (the form asks for the Discord username and the two agreement checkboxes), then fill and submit the project form with the GitHub URL, APK release URL, YouTube link, the four screenshots from `docs/media/`, and the track/bonus categories (**Android Track**, **Best Use of Agentic Workflow**, **Best Use of Frontier Models**). Ready-to-paste text: `docs/devpost-draft.md` (this file).
 - [ ] **Join the PICO Developer Discord** and verify the entrant accounts per contest rules.
 - [ ] *(optional)* 30-second social clip for **Most Viral on Social** (`#PICOSpaceProgram`).

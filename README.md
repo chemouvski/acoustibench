@@ -6,6 +6,8 @@ AcoustiBench is a Kotlin app for **PICO OS 6** built on the **PICO Spatial SDK 6
 
 Submission for the **PICO Space Program** hackathon: Android track, plus the *Best Use of Frontier Models* and *Best Use of Agentic Workflow* bonus categories.
 
+**Demo video (2:43, real emulator footage):** https://youtu.be/EKrlcItkz6Y  ·  **Installable APK:** [Release v0.1.0](https://github.com/chemouvski/acoustibench/releases/tag/v0.1.0)  ·  **Judge walkthrough:** [docs/TESTING.md](docs/TESTING.md)
+
 | AI Coach stages a plan (ghost preview) | After applying the plan: Before/After KPIs |
 | :---: | :---: |
 | ![AI Coach staged ghost preview on the PICO emulator](docs/media/01-ai-coach-staged-ghost-preview.jpg) | ![Applied plan with Before/After deltas and the coach decision transcript](docs/media/02-ai-coach-applied-before-after-kpis.jpg) |
