@@ -99,8 +99,9 @@ Walkthrough highlights: pick a room preset (`Bedroom Desk Studio` / `Concrete Lo
 
 Before submitting on Devpost (deadline **February 1, 2027 12:00 PM PST**):
 
-- [ ] **Create GitHub repository** from `acoustibench/` (MIT `LICENSE` is at the repo root), push source + docs, and publish a GitHub Release containing `app-debug.apk` (or add `@picospaceprogram-judge` if kept private).
-- [ ] **Record demo video (< 3:00)** and optional **30-second social clip** following `docs/video-script.md` (with voiceover narration and real PICO Emulator capture, plus optional live API key run with key redacted).
-- [ ] **Upload video to YouTube** (public or unlisted) and verify duration is strictly under 3:00.
-- [ ] **Fill and submit the Devpost form** with the final GitHub URL, APK release URL, YouTube link, screenshots from `docs/media/`, and selected track/bonus categories (**Android Track**, **Best Use of Frontier Models**, **Best Use of Agentic Workflow**, optional **Most Viral on Social**).
-- [ ] **Verify entrant accounts & PICO Developer Discord membership** per contest rules.
+- [x] **GitHub repository created:** https://github.com/chemouvski/acoustibench (public, MIT), with the release **v0.1.0** containing the installable debug APK: https://github.com/chemouvski/acoustibench/releases/tag/v0.1.0
+- [x] **Demo video produced (2:42, real emulator footage, see `docs/video-script.md`)**, attached to the release as `AcoustiBench_demo.mp4`.
+- [ ] **Upload the video to YouTube** (public) and put the link in the Devpost form and the README.
+- [ ] **Register for the hackathon on Devpost** (the form asks for the Discord username and the two agreement checkboxes), then fill and submit the project form with the GitHub URL, APK release URL, YouTube link, the four screenshots from `docs/media/`, and the track/bonus categories (**Android Track**, **Best Use of Agentic Workflow**, **Best Use of Frontier Models**). Ready-to-paste text: `docs/devpost-draft.md` (this file).
+- [ ] **Join the PICO Developer Discord** and verify the entrant accounts per contest rules.
+- [ ] *(optional)* 30-second social clip for **Most Viral on Social** (`#PICOSpaceProgram`).
