@@ -1,0 +1,39 @@
+# Note: agp ("8.13.2") and kotlin ("2.1.20") are mirrored in root build.gradle.kts's
+# conditional buildscript classpath so core-only builds never resolve AGP.
+[versions]
+agp = "8.13.2"
+kotlin = "2.1.20"
+kotlinx-serialization = "1.7.3"
+coreKtx = "1.13.0"
+spatialBom = "6.2.8"
+annotation = "1.7.0"
+appcompat = "1.6.1"
+junit = "5.11.3"
+junit-platform = "1.11.3"
+
+[libraries]
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+spatial-bom = { group = "com.pico.spatial", name = "bom", version.ref = "spatialBom" }
+spatial-core = { group = "com.pico.spatial.core", name = "core" }
+spatial-foundation = { group = "com.pico.spatial.foundation", name = "foundation" }
+spatial-ui-platform = { group = "com.pico.spatial.ui", name = "platform" }
+spatial-ui-foundation = { group = "com.pico.spatial.ui", name = "foundation" }
+spatial-ui-design = { group = "com.pico.spatial.ui", name = "design" }
+spatial-ui-sense = { group = "com.pico.spatial.sense", name = "sense" }
+spatial-ui-tracking = { group = "com.pico.spatial.tracking", name = "tracking" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-annotation = { group = "androidx.annotation", name = "annotation", version.ref = "annotation" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit" }
+junit-jupiter-params = { module = "org.junit.jupiter:junit-jupiter-params", version.ref = "junit" }
+junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "junit-platform" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }

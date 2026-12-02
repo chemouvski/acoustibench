@@ -1,0 +1,47 @@
+# ---- Gradle / Kotlin build outputs ----
+.gradle/
+.kotlin/
+build/
+out/
+**/build/
+.externalNativeBuild/
+.cxx/
+
+# ---- Local machine configuration (SDK paths, optional API keys) ----
+local.properties
+secrets.properties
+api-keys.*
+.env
+.env.*
+
+# ---- Release artefacts and signing material (APKs go to GitHub Releases, never into git) ----
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+*.key
+*.pem
+keystore.properties
+
+# ---- IDE files ----
+.idea/
+*.iml
+.vscode/
+.fleet/
+*.swp
+*~
+
+# ---- OS noise ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs, dumps and generated test output ----
+*.log
+*.hprof
+verify-last.txt
+emu-report.txt
+emu-start.out
+
+# Keep the Gradle wrapper (needed so judges can build with ./gradlew)
+!gradle/wrapper/gradle-wrapper.jar

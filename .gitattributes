@@ -1,0 +1,8 @@
+# Normalise line endings so scripts run on Linux/macOS and Windows alike
+* text=auto
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.jpg binary
